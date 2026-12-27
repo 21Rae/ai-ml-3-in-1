@@ -19,6 +19,10 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
+## Datasets
+
+Every notebook creates or downloads its own data, so the notebooks run as they are. All the datasets are also in the [`datasets`](datasets/) folder as CSV files, so you can open them in Excel or Google Sheets, or use them in your own projects. The [datasets README](datasets/README.md) lists each file and the lectures that use it.
+
 ## Part 1: Python and Machine Learning for Beginners
 
 Python from zero, NumPy, pandas, Matplotlib, then supervised learning from k-nearest neighbours to gradient boosting.
